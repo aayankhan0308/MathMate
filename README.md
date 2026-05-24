@@ -36,7 +36,7 @@ MathMate is a simple yet clean number utility app that performs three core mathe
 ## 🚀 How to Run
 
 1. Clone this repository
-2. 2. Open in **Android Studio**
+2. Open in **Android Studio**
 3. Let Gradle sync finish
 4. Run on emulator or physical device ✅
 
