@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy_dark">#FFFFFF</color>
+    <color name="navy_card">#FFFFFF</color>
+    <color name="sky_blue">#1E90FF</color>
+    <color name="sky_blue_dim">#E8F4FF</color>
+    <color name="white_text">#1A1A1A</color>
+    <color name="grey_text">#555555</color>
+    <color name="white">#FFFFFF</color>
+</resources>

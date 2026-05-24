@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">MathMate</string>
+    <string name="tagline">Built for curious minds</string>
+    <string name="prime_title">Prime Checker</string>
+    <string name="prime_desc">Check if a number is prime</string>
+    <string name="oddeven_title">Odd / Even</string>
+    <string name="oddeven_desc">Find out odd or even instantly</string>
+    <string name="factorial_title">Factorial Finder</string>
+    <string name="factorial_desc">Calculate factorial of any number</string>
+    <string name="enter_number">Enter a number</string>
+    <string name="check">Check</string>
+    <string name="calculate">Calculate</string>
+    <string name="result">Result will appear here</string>
+    <string name="back">← Back</string>
+</resources>
